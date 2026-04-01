@@ -11,7 +11,7 @@ export async function getPosts(limit = 10){
     return data.slice(0, limit);
 }
 
-async function getUsersById(id){
+export async function getUserById(id){
     const res =  await fetch(`${URI_BASE}/users/${id}`);
     
     if(!res.ok){
